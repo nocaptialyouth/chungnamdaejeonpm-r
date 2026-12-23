@@ -394,7 +394,7 @@
     const allChip = document.createElement("button");
     allChip.className = "drawer-chip" + (state.district === "" ? " active" : "");
     allChip.dataset.district = "";
-    allChip.innerHTML = `경북 전체 <span class="cnt" style="margin-left: 4px; font-size: 11px; opacity: 0.7;">${data.length}</span>`;
+    allChip.innerHTML = `충남·대전 전체 <span class="cnt" style="margin-left: 4px; font-size: 11px; opacity: 0.7;">${data.length}</span>`;
     row.appendChild(allChip);
     
     districtOrder.forEach((gugun) => {
