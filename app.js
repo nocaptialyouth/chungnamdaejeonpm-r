@@ -69,7 +69,7 @@
     if (/공식|HIRA 확인|HIRA 개별확인|공단/.test(item.verification)) score += 4;
     else if (VERIFIED.test(item.verification)) score += 2;
     if (/있음/.test(item.rehabDept)) score += 2;
-    if (/지정/.test(item.recovery)) score += 2;
+    if (/^지정/.test(item.recovery)) score += 2;
     if (isPhone(item.phone)) score += 1;
     return score;
   };
@@ -475,7 +475,7 @@
     $("#totalStat").textContent = data.length;
     $("#districtStat").textContent = new Set(data.map((item) => item.district).filter(Boolean)).size;
     $("#confirmedStat").textContent = data.filter((item) => /있음/.test(item.rehabDept)).length;
-    $("#recoveryStat").textContent = data.filter((item) => /지정/.test(item.recovery)).length;
+    $("#recoveryStat").textContent = data.filter((item) => /^지정/.test(item.recovery)).length;
     
     renderDistrictRow();
   }
