@@ -14,6 +14,10 @@
 
 ## 페이지
 
+- [회복기 지정병원 7곳](https://chungnamdaejeonpm-r.vercel.app/designated.html)
+- [시·군·구별 기관](https://chungnamdaejeonpm-r.vercel.app/guide-districts.html)
+- [공공 지원 안내](https://chungnamdaejeonpm-r.vercel.app/support.html)
+- [자료 확인 방법](https://chungnamdaejeonpm-r.vercel.app/method.html)
 - [기관 검색 (첫 화면)](https://chungnamdaejeonpm-r.vercel.app/)
 - [서비스 소개](https://chungnamdaejeonpm-r.vercel.app/about.html)
 - [개인정보처리방침](https://chungnamdaejeonpm-r.vercel.app/privacy.html)
